@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: umka-education
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.24.0
+      - key: DEMO_MODE
+        value: "1"
